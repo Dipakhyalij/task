@@ -1,20 +1,136 @@
+# CORE – Frontend Practical Assignment
 
-# React + Vite
+## 📌 Project Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a pixel-perfect implementation of the provided Figma design for the CORE Employee Management interface.
 
-Currently, two official plugins are available:
+The application includes:
+- Sidebar navigation layout
+- Header section with controls
+- Employee card grid view
+- Pagination component
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The interface has been implemented with close visual accuracy to the provided Figma design and follows a clean, modular component structure.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Live Demo
 
-## Expanding the ESLint configuration
+Live URL:  
+https://taskfigmaa.netlify.app/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# task
- b8eb167d33d0a34a2c5b9a1e0a8b90cd7500c7cb
+---
+
+## 📂 Git Repository
+
+GitHub Repository:  
+https://github.com/Dipakhyalij/task
+
+---
+
+## 🛠 Tech Stack
+
+- React (Vite)
+- Tailwind CSS
+- Lucide React (Icons)
+- JavaScript (ES6+)
+
+---
+
+## 📁 Project Structure
+
+```
+src/
+ ├── components/
+ │    ├── Sidebar.jsx
+ │    ├── Header.jsx
+ │    ├── EmployeeCard.jsx
+ │    ├── Pagination.jsx
+ │
+ ├── pages/
+ │    ├── People.jsx
+ │
+ ├── App.jsx
+ ├── main.jsx
+```
+
+The project follows a reusable and scalable component-based architecture.
+
+---
+
+## ✨ Features Implemented
+
+- Sidebar navigation with active state
+- Responsive header layout
+- Employee card grid (responsive)
+- Pagination UI
+- Clean and maintainable code structure
+- Responsive design across devices
+
+---
+
+## 📱 Responsiveness
+
+The application has been tested across:
+
+- Desktop (1440px)
+- Laptop (1024px)
+- Tablet (768px)
+- Mobile (375px)
+
+Responsive behavior includes:
+- Adaptive grid layout (1 / 2 / 4 columns)
+- Flexible header alignment
+- Optimized spacing for smaller screens
+- Proper overflow handling
+
+---
+
+## ⚙️ Setup Instructions
+
+To run this project locally:
+
+1. Clone the repository:
+
+   git clone https://github.com/your-username/core-assignment.git
+
+2. Navigate to the project folder:
+
+   cd core-assignment
+
+3. Install dependencies:
+
+   npm install
+
+4. Start the development server:
+
+   npm run dev
+
+---
+
+## 📦 Build for Production
+
+To create a production build:
+
+npm run build
+
+---
+
+## 📌 Assumptions
+
+- Static employee data has been used (no backend provided).
+- Icons were implemented using Lucide React.
+- Minor approximations were made where exact assets were not available.
+- Pagination and filters are UI-level unless specified.
+
+---
+
+## 🎯 Notes
+
+- The UI has been implemented to closely match the Figma design.
+- Clean coding practices and reusable components were followed.
+- The final build contains no console errors or warnings.
+
+---
+
+Thank you for reviewing the assignment.
